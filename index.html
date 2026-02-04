@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <title>تفاعل مع العميل</title>
+</head>
+<body>
+    <h1>أهلاً بيك</h1>
+
+    <form method="POST">
+        <label>الاسم:</label>
+        <input type="text" name="myname" required>
+        <br><br>
+        
+        <label>الوظيفة:</label>
+        <input type="text" name="myjob" required>
+        <br><br>
+
+        <button type="submit">إرسال البيانات</button>
+    </form>
+
+    <hr>
+
+    {{if .Name}}
+    <div style="background-color: #d4edda; padding: 20px; border-radius: 10px;">
+        <h2>النتيجة من السيرفر:</h2>
+        <p>مرحباً يا <b>{{.Name}}</b></p>
+        <p>أنت تعمل كـ: <b>{{.Job}}</b></p>
+    </div>
+    {{end}}
+
+</body>
+</html>
